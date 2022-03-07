@@ -17,6 +17,7 @@ Recovery
 ![8](https://user-images.githubusercontent.com/83319306/156959376-db5cd567-9c00-4c68-9a7e-83158f4741e0.png)
 
 Code structure
+
 ![CodeEcommerce](https://user-images.githubusercontent.com/83319306/156959418-9c9b1aec-15bc-4810-bc21-6fb07c769465.png)
 
 
